@@ -2,7 +2,7 @@ const $ = id => document.getElementById(id);
 let client, timer;
 
 function sample() {
-  return { temperature: 35,
+  return { temperature: 40,
            voltage: +(4.8 + Math.random()*0.4).toFixed(2) };
 }
 
